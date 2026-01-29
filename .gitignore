@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Uploads & data
+uploads/
+data/
+
+# OS
+.DS_Store
+.env
